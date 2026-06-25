@@ -1,0 +1,34 @@
+# LangGraph
+langgraph
+
+# SQLite Integration
+langgraph-checkpoint-sqlite
+
+# Postgre-SQL Integration
+langgraph-checkpoint-postgres
+
+# Langchain
+langchain
+
+# Langchain-core
+langchain-core
+
+# Langchain-community version
+langchain-community
+
+# Langchain Chroma DB for vector storing
+langchain-chroma
+
+# OpenAI Integration
+langchain-openai
+
+# Groq Integration
+langchain-groq
+
+# Environment Variable Management
+python-dotenv
+
+# UI Integration
+streamlit
+
+psycopg[binary,pool]
